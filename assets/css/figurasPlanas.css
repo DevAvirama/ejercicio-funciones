@@ -1,0 +1,153 @@
+/* =========================================
+   ESTILOS UNIVERSALES - MATH TOOLS (DARK NEON)
+   Archivo: assets/css/styles.css
+   ========================================= */
+
+:root {
+    --aqua: #00ffff;           /* Color Neón Principal */
+    --black: #050505;          /* Fondo base (Casi negro) */
+    --card-bg: #141414;        /* Fondo de las tarjetas */
+    --text-white: #ffffff;     /* Texto blanco puro */
+    --text-muted: #b0b0b0;     /* Texto secundario */
+    --border-color: #333333;   /* Color de bordes sutiles */
+}
+
+/* 1. CONFIGURACIÓN GENERAL
+   ========================================= */
+body {
+    background-color: var(--black);
+    color: var(--text-white);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    min-height: 100vh;
+}
+
+/* Forzar que todos los textos sean blancos por defecto */
+h1, h2, h3, h4, h5, h6, p, span, label, li, div, small {
+    color: var(--text-white);
+}
+
+/* Utilidades */
+.text-aqua { color: var(--aqua) !important; }
+.text-white-50 { color: rgb(255, 255, 255) !important; }
+.fade-in { animation: fadeIn 0.8s ease-out; }
+
+/* 2. NAVBAR (BARRA DE NAVEGACIÓN)
+   ========================================= */
+.navbar {
+    background-color: rgba(20, 20, 20, 0.95) !important;
+    border-bottom: 1px solid var(--aqua);
+    backdrop-filter: blur(10px);
+}
+
+.navbar-brand, .nav-link {
+    color: var(--text-white) !important;
+    transition: color 0.3s;
+}
+
+.nav-link:hover, .nav-link.active {
+    color: var(--aqua) !important;
+    text-shadow: 0 0 8px rgba(0, 255, 255, 0.4);
+}
+
+.dropdown-menu {
+    background-color: var(--card-bg);
+    border: 1px solid var(--border-color);
+}
+
+.dropdown-item { color: var(--text-white); }
+.dropdown-item:hover {
+    background-color: var(--aqua);
+    color: #000 !important;
+}
+
+/* 3. TARJETAS DE EJERCICIOS (GRID SYSTEM)
+   ========================================= */
+.card-custom {
+    background-color: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+    position: relative;
+    overflow: hidden;
+}
+
+/* Efecto Hover (Al pasar el mouse) */
+.card-custom:hover {
+    transform: translateY(-5px); /* Se levanta un poco */
+    border-color: var(--aqua);   /* El borde se pone azul neón */
+    box-shadow: 0 10px 25px rgba(0, 255, 255, 0.15); /* Resplandor */
+}
+
+/* Asegura que los iconos SVG dentro de las tarjetas sean Aqua */
+.card-custom svg {
+    color: var(--aqua);
+    transition: transform 0.3s;
+}
+
+.card-custom:hover svg {
+    transform: scale(1.1); /* El icono crece un poco al hacer hover */
+}
+
+/* Bloques de código (Fórmulas) */
+code {
+    background-color: #000;
+    border: 1px solid #333;
+    border-radius: 4px;
+    padding: 4px 8px;
+    font-family: 'Courier New', Courier, monospace;
+    letter-spacing: 1px;
+}
+
+/* 4. FORMULARIOS E INPUTS
+   ========================================= */
+.form-control {
+    background-color: #000000 !important; /* Fondo Negro */
+    border: 1px solid #444;
+    color: var(--aqua) !important; /* Texto Neon */
+    font-weight: 500;
+}
+
+.form-control:focus {
+    background-color: #000000 !important;
+    border-color: var(--aqua);
+    box-shadow: 0 0 10px rgba(0, 255, 255, 0.25);
+}
+
+/* Placeholder gris para que no confunda */
+.form-control::placeholder {
+    color: #555 !important;
+}
+
+/* Labels pequeños */
+.form-label.small {
+    color: #aaa;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* 5. BOTONES
+   ========================================= */
+.btn-aqua {
+    background-color: var(--aqua);
+    color: #000000 !important; /* Texto negro para contraste */
+    font-weight: 800;
+    border: none;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    padding: 10px 20px;
+    transition: all 0.3s ease;
+}
+
+.btn-aqua:hover {
+    background-color: #ffffff; /* Se vuelve blanco al pasar el mouse */
+    box-shadow: 0 0 15px var(--aqua);
+    transform: scale(1.02);
+}
+
+/* 6. ANIMACIONES
+   ========================================= */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}

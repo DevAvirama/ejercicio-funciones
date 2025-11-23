@@ -1,0 +1,160 @@
+/* =========================================
+   ESTILOS DARK NEON - MATH TOOLS
+   Archivo: assets/css/styles.css
+   ========================================= */
+
+:root {
+    --aqua: #00ffff;           /* Color Neón Principal */
+    --black: #050505;          /* Fondo base (Casi negro) */
+    --card-bg: #141414;        /* Fondo de tarjetas */
+    --text-white: #ffffff;     /* Texto blanco puro */
+    --border-color: #333333;   /* Color de bordes sutiles */
+}
+
+/* 1. CONFIGURACIÓN GLOBAL
+   ========================================= */
+body {
+    background-color: var(--black);
+    color: var(--text-white);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    overflow-x: hidden; /* Evita scroll lateral no deseado */
+}
+
+/* Forzar texto blanco en todos los elementos de Bootstrap */
+h1, h2, h3, h4, h5, h6, p, span, div, li, a {
+    color: var(--text-white);
+    text-decoration: none;
+}
+
+/* Utilidades de Color */
+.text-aqua {
+    color: var(--aqua) !important;
+    text-shadow: 0 0 10px rgba(0, 255, 255, 0.4); /* Pequeño brillo en el texto */
+}
+
+.text-white-50 {
+    color: rgba(255, 255, 255, 0.6) !important; /* Gris claro para subtítulos */
+}
+
+/* 2. NAVBAR (BARRA DE NAVEGACIÓN)
+   ========================================= */
+.navbar {
+    background-color: rgba(5, 5, 5, 0.9) !important; /* Fondo semi-transparente */
+    border-bottom: 1px solid var(--aqua);
+    backdrop-filter: blur(10px);
+}
+
+.navbar-brand {
+    font-weight: 800;
+    letter-spacing: 1px;;
+    color: var(--text-white) !important;
+}
+
+.nav-link {
+    font-weight: 500;
+    transition: all 0.3s ease;
+    color: var(--text-white);
+}
+
+.nav-link:hover, .nav-link.active {
+    color: var(--aqua) !important;
+    text-shadow: 0 0 8px var(--aqua);
+}
+
+/* Menú Desplegable (Dropdown) */
+.dropdown-menu {
+    background-color: var(--card-bg);
+    border: 1px solid var(--aqua);
+    box-shadow: 0 0 15px rgba(0, 255, 255, 0.1);
+}
+
+.dropdown-item {
+    color: var(--text-white);
+}
+
+.dropdown-item:hover {
+    background-color: var(--aqua);
+    color: #000 !important; /* Texto negro al pasar el mouse */
+}
+
+.dropdown-divider {
+    border-top: 1px solid #333;
+}
+
+/* Icono de hamburguesa en móviles */
+.navbar-toggler {
+    border-color: var(--aqua);
+}
+.navbar-toggler-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba(0, 255, 255, 1)' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e") !important;
+}
+
+/* 3. IMÁGENES Y EFECTOS VISUALES
+   ========================================= */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Sombra Neón para la imagen principal */
+.shadow-lg {
+    box-shadow: 0 10px 40px rgba(0, 255, 255, 0.15) !important;
+}
+
+/* Animación de entrada suave */
+.fade-in {
+    animation: fadeIn 1.2s ease-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* 4. ELEMENTOS DE FORMULARIOS Y TARJETAS (Para las otras páginas)
+   ========================================= */
+/* Esto asegura que si reutilizas este CSS en las páginas de ejercicios, funcionen bien */
+
+.card-custom {
+    background-color: var(--card-bg);
+    border: 1px solid #333;
+    border-radius: 12px;
+    transition: transform 0.3s, border-color 0.3s;
+}
+
+.card-custom:hover {
+    transform: translateY(-5px);
+    border-color: var(--aqua);
+}
+
+.form-control {
+    background-color: #000 !important;
+    border: 1px solid #444;
+    color: var(--aqua) !important;
+}
+
+.form-control:focus {
+    box-shadow: 0 0 10px rgba(0, 255, 255, 0.3);
+    border-color: var(--aqua);
+}
+
+.btn-aqua {
+    background-color: var(--aqua);
+    color: #000 !important;
+    font-weight: bold;
+    border: none;
+    padding: 10px 20px;
+    transition: 0.3s;
+}
+
+.btn-aqua:hover {
+    background-color: #fff;
+    box-shadow: 0 0 20px var(--aqua);
+}
+
+/* 5. FOOTER
+   ========================================= */
+footer {
+    background-color: #000;
+    border-top: 1px solid #222 !important;
+}
